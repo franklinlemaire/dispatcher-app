@@ -1,0 +1,10 @@
+{
+  "facture": "Facture fournisseur à payer",
+  "devis": "Devis reçu d'un fournisseur",
+  "demande_devis": "Demande de devis / de prix envoyée par un client",
+  "bon_commande": "Bon de commande",
+  "reclamation": "Réclamation client",
+  "relance_impaye": "Relance pour facture impayée",
+  "changement_coordonnees": "Demande de changement de coordonnées bancaires",
+  "incertain_autre": "Document hors périmètre ou ambigu"
+}
