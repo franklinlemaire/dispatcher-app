@@ -1,0 +1,151 @@
+fichier;categorie;emetteur;montant_ttc;date;numero;difficulte;format;source;defauts
+doc_0001.jpg;demande_devis;NANA Industrie;;2026-08-03;;difficile;scan;synthetique;"tampon:COPIE;dpi:110;augraphy:difficile;rotation:-3.6"
+doc_0002.jpg;changement_coordonnees;DJOMO Logistique;308000;2026-11-23;FAC-2026-9190;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.6"
+doc_0003.pdf;relance_impaye;MANGA Services Ets;6698000;2026-07-24;FAC-2026-8347;facile;pdf;synthetique;
+doc_0004.jpg;changement_coordonnees;BELLO Equipements SARL;;2026-12-07;FAC-2025-4979;difficile;scan;synthetique;"tampon:COPIE;dpi:110;augraphy:difficile;rotation:-4.2"
+doc_0005.pdf;bon_commande;ATANGANA Technologies;3615064;2026-09-29;BC-2026-2608;facile;pdf;synthetique;
+doc_0006.jpg;demande_devis;SA TCHOUA Industrie;;2026-04-23;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.5"
+doc_0007.pdf;changement_coordonnees;SAS EKOTTO Négoce;;2026-05-12;FAC-2026-1772;facile;pdf;synthetique;
+doc_0008.jpg;devis;SAS LAURENT BTP;633814;2026-10-19;DV-2026-2980;difficile;scan;synthetique;"tampon:COPIE;dpi:110;augraphy:difficile;rotation:-1.3"
+doc_0009.pdf;devis;ATANGANA Technologies;72385;2026-04-09;DV-2025-3181;facile;pdf;synthetique;
+doc_0010.pdf;devis;TRAORE Logistique;510509;2026-08-02;DV-2026-9643;facile;pdf;synthetique;
+doc_0011.pdf;demande_devis;GIE FOTSO Distribution;;2026-08-28;;facile;pdf;synthetique;
+doc_0012.pdf;bon_commande;MOULIN Logistique;610560;2026-05-10;BC-2026-6771;facile;pdf;synthetique;
+doc_0013.pdf;facture;DJOMO BTP SAS;6031784;2026-08-22;FAC-2025-4527;facile;pdf;synthetique;
+doc_0014.jpg;incertain_autre;SA EBOGO Négoce;;2026-02-08;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.2"
+doc_0015.jpg;reclamation;ATANGANA Logistique;;2026-03-15;;difficile;scan;synthetique;"dpi:130;augraphy:difficile;rotation:-3.5"
+doc_0016.pdf;facture;DAVID Industrie;2227590;2026-11-18;FA-2026-2154;facile;pdf;synthetique;
+doc_0017.pdf;changement_coordonnees;MARTINEZ Equipements;;2026-04-24;FAC-2026-1912;facile;pdf;synthetique;
+doc_0018.jpg;facture;MORIN Services;560833;2026-05-05;FAC-2025-3818;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.9"
+doc_0019.jpg;bon_commande;SIMO Industrie;1756076;2026-08-16;BC-2025-2068;difficile;scan;synthetique;"dpi:150;augraphy:difficile;rotation:5.1"
+doc_0020.jpg;facture;NGANOU Industrie Ets;157410;2026-05-28;FAC-2025-7901;difficile;scan;synthetique;"dpi:150;augraphy:difficile;rotation:2.4"
+doc_0021.pdf;relance_impaye;SAS HAMADOU Logistique;4625500;2026-05-20;FAC-2026-6786;facile;pdf;synthetique;
+doc_0022.pdf;changement_coordonnees;SA ABENA BTP;;2026-01-11;FAC-2026-1444;facile;pdf;synthetique;
+doc_0023.pdf;demande_devis;TCHAMENI Services;;2026-02-04;;facile;pdf;synthetique;
+doc_0024.jpg;relance_impaye;MOUKOURI Négoce SARLU;1229500;2026-05-25;FAC-2025-5483;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.7"
+doc_0025.jpg;changement_coordonnees;BIYA Equipements SARLU;;2026-09-17;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.9"
+doc_0026.pdf;incertain_autre;AUGER Industrie Ets;;2026-08-12;;facile;pdf;synthetique;
+doc_0027.jpg;facture;BOUTIN Equipements;908685;2026-09-13;INV-2026-7033;difficile;scan;synthetique;"dpi:110;augraphy:difficile;rotation:0.4"
+doc_0028.jpg;devis;SARLU MOUKOURI BTP;7023825;2026-04-13;DV-2026-4151;difficile;scan;synthetique;"tampon:URGENT;dpi:110;augraphy:difficile;rotation:-1.1"
+doc_0029.jpg;changement_coordonnees;YOMBI Distribution;6083000;2026-11-08;FAC-2025-6002;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.5"
+doc_0030.jpg;reclamation;EKOTTO Industrie;;2026-02-03;;difficile;scan;synthetique;"tampon:URGENT;dpi:150;augraphy:difficile;rotation:-5.8"
+doc_0031.jpg;demande_devis;OWONA Technologies;;2026-05-26;;difficile;scan;synthetique;"dpi:110;augraphy:difficile;rotation:-6.4"
+doc_0032.pdf;demande_devis;NDJOCK Logistique;;2026-07-09;;facile;pdf;synthetique;
+doc_0033.pdf;devis;GIE LOPES Equipements;2128732;2026-07-25;DV-2025-6330;facile;pdf;synthetique;
+doc_0034.pdf;incertain_autre;MOUKOURI Négoce;;2026-02-26;;facile;pdf;synthetique;
+doc_0035.jpg;incertain_autre;Ets OWONA Services;;2026-05-23;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.6"
+doc_0036.jpg;relance_impaye;SARLU ROBERT Distribution;7943500;2026-08-30;FAC-2025-6667;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.0"
+doc_0037.pdf;relance_impaye;THIERRY BTP;6793500;2026-04-06;FAC-2025-2876;facile;pdf;synthetique;
+doc_0038.pdf;bon_commande;SAS LEROUX BTP;17997600;2026-10-09;BC-2026-8654;facile;pdf;synthetique;
+doc_0039.pdf;relance_impaye;SIMO BTP Ets;3074000;2026-07-13;FAC-2026-1944;facile;pdf;synthetique;
+doc_0040.jpg;demande_devis;WAMBA Négoce;;2026-09-15;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.0"
+doc_0041.pdf;bon_commande;MEYER Négoce;276302;2026-08-19;BC-2025-4399;facile;pdf;synthetique;
+doc_0042.jpg;reclamation;FABRE Services;;2026-03-16;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.1"
+doc_0043.jpg;reclamation;WAMBA Technologies SAS;;2026-01-31;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.4"
+doc_0044.pdf;facture;MOUKOURI Logistique;484990;2026-04-28;FA-2025-4594;facile;pdf;synthetique;
+doc_0045.jpg;reclamation;PEREIRA Distribution;;2026-05-07;;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:150;augraphy:difficile;rotation:0.2"
+doc_0046.pdf;reclamation;FOTSO Equipements;;2026-11-17;;facile;pdf;synthetique;
+doc_0047.jpg;devis;Ets HAMADOU Industrie;1995887;2026-07-29;DV-2025-4140;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:130;augraphy:difficile;rotation:5.5"
+doc_0048.jpg;incertain_autre;SARLU TCHAMENI Services;;2026-09-05;;difficile;scan;synthetique;"tampon:REÇU LE;dpi:150;augraphy:difficile;rotation:-6.7"
+doc_0049.pdf;reclamation;KAMGA Distribution;;2026-04-06;;facile;pdf;synthetique;
+doc_0050.pdf;demande_devis;YOMBI Logistique;;2026-06-11;;facile;pdf;synthetique;
+doc_0051.jpg;relance_impaye;GIE NGUEMA Industrie;7165000;2026-02-14;FAC-2026-9999;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.9"
+doc_0052.pdf;reclamation;NDJOCK Logistique;;2026-05-23;;facile;pdf;synthetique;
+doc_0053.jpg;bon_commande;TAGNE Logistique GIE;822467;2026-11-29;BC-2025-7033;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.8"
+doc_0054.pdf;devis;ATANGANA Négoce SARL;5254632;2026-06-29;DEV-2026-1381;facile;pdf;synthetique;
+doc_0055.jpg;relance_impaye;TCHAMENI Services;3479000;2026-02-12;FAC-2025-8378;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:110;augraphy:difficile;rotation:-5.8"
+doc_0056.jpg;facture;DJOMO BTP SARLU;357750;2026-07-04;INV-2026-2578;difficile;scan;synthetique;"tampon:COPIE;dpi:110;augraphy:difficile;rotation:4.2"
+doc_0057.jpg;facture;SARLU FISCHER Négoce;70119;2026-06-05;FA-2025-8955;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.0"
+doc_0058.pdf;facture;WAMBA Logistique SA;49370;2026-06-11;FA-2026-3828;facile;pdf;synthetique;
+doc_0059.pdf;demande_devis;ONANA Services;;2026-02-22;;facile;pdf;synthetique;
+doc_0060.pdf;devis;ELOUNDOU Equipements SARL;218500;2026-04-13;DV-2026-8922;facile;pdf;synthetique;
+doc_0061.jpg;facture;LAMBERT Equipements;22538;2026-10-16;INV-2025-8036;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-2.0"
+doc_0062.jpg;devis;PELTIER Industrie;1554066;2026-10-15;DEV-2026-5027;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.3"
+doc_0063.jpg;facture;LELEU Services;3139852;2026-01-18;FA-2025-1216;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:110;augraphy:difficile;rotation:-2.4"
+doc_0064.jpg;incertain_autre;CHARPENTIER Négoce;;2026-08-30;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.8"
+doc_0065.jpg;devis;GIE CHEVALIER Services;6806074;2026-03-06;DV-2025-2423;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.2"
+doc_0066.jpg;incertain_autre;GIE REY Négoce;;2026-05-02;;difficile;scan;synthetique;"dpi:130;augraphy:difficile;rotation:3.2"
+doc_0067.jpg;bon_commande;FOTSO Industrie Ets;576216;2026-01-16;BC-2025-7776;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:150;augraphy:difficile;rotation:-0.4"
+doc_0068.jpg;bon_commande;MBARGA BTP SAS;4858841;2026-11-30;BC-2025-9831;difficile;scan;synthetique;"tampon:URGENT;dpi:130;augraphy:difficile;rotation:3.0"
+doc_0069.pdf;incertain_autre;TCHAMENI Technologies;;2026-08-29;;facile;pdf;synthetique;
+doc_0070.pdf;bon_commande;BOUSQUET Distribution;1684048;2026-07-11;BC-2025-0068;facile;pdf;synthetique;
+doc_0071.jpg;facture;TCHOUA Equipements;1904184;2026-03-01;FA-2026-7773;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.4"
+doc_0072.jpg;reclamation;SA GONCALVES Industrie;;2026-05-29;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.9"
+doc_0073.pdf;facture;Ets TAGNE Distribution;592911;2026-07-30;FAC-2026-0203;facile;pdf;synthetique;
+doc_0074.jpg;facture;DA COSTA Services;5258925;2026-11-13;INV-2026-5954;difficile;scan;synthetique;"dpi:150;augraphy:difficile;rotation:-5.4"
+doc_0075.jpg;facture;SARLU BOUTIN Industrie;3204724;2026-09-16;FAC-2026-9587;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.2"
+doc_0076.jpg;incertain_autre;HAMADOU Logistique;;2026-08-02;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.1"
+doc_0077.pdf;relance_impaye;GIE EBOGO BTP;3213000;2026-11-05;FAC-2025-1221;facile;pdf;synthetique;
+doc_0078.pdf;devis;EKOTTO BTP SA;103748;2026-06-19;DEV-2026-9197;facile;pdf;synthetique;
+doc_0079.jpg;changement_coordonnees;GUÉRIN Industrie;;2026-04-20;;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:130;augraphy:difficile;rotation:-6.8"
+doc_0080.jpg;reclamation;EBOGO BTP;;2026-11-21;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.6"
+doc_0081.jpg;reclamation;MBARGA Distribution SA;;2026-11-12;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.2"
+doc_0082.pdf;relance_impaye;PINTO Technologies;6111500;2026-04-25;FAC-2025-6501;facile;pdf;synthetique;
+doc_0083.jpg;reclamation;MBARGA Distribution;;2026-07-12;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.7"
+doc_0084.jpg;relance_impaye;SARLU NJOYA Distribution;7873500;2026-10-16;FAC-2026-9938;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.9"
+doc_0085.pdf;bon_commande;SARL DJOMO Services;914800;2026-09-04;BC-2026-2194;facile;pdf;synthetique;
+doc_0086.pdf;reclamation;POTTIER BTP;;2026-09-05;;facile;pdf;synthetique;
+doc_0087.jpg;relance_impaye;TCHAMENI BTP;2729500;2026-01-18;FAC-2025-0005;difficile;scan;synthetique;"dpi:110;augraphy:difficile;rotation:-5.7"
+doc_0088.jpg;facture;YOMBI Equipements SA;1071223;2026-08-24;FAC-2025-6270;difficile;scan;synthetique;"dpi:150;augraphy:difficile;rotation:5.7"
+doc_0089.pdf;bon_commande;NJOYA Industrie;100170;2026-07-23;BC-2026-8860;facile;pdf;synthetique;
+doc_0090.pdf;reclamation;SARLU MOUKOURI Technologies;;2026-05-01;;facile;pdf;synthetique;
+doc_0091.pdf;incertain_autre;EBOGO BTP SARL;;2026-08-17;;facile;pdf;synthetique;
+doc_0092.jpg;reclamation;SAS MARÉCHAL Négoce;;2026-06-08;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.1"
+doc_0093.pdf;facture;WAGNER Logistique;630952;2026-03-11;FA-2026-7817;facile;pdf;synthetique;
+doc_0094.pdf;bon_commande;OWONA Négoce;613400;2026-03-19;BC-2026-4411;facile;pdf;synthetique;
+doc_0095.jpg;devis;ONANA Logistique;14249182;2026-01-18;DEV-2025-7747;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.2"
+doc_0096.jpg;bon_commande;SARLU ABENA Industrie;3460396;2026-07-13;BC-2026-7169;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.9"
+doc_0097.pdf;bon_commande;NGUEMA Négoce;3273532;2026-02-24;BC-2026-8027;facile;pdf;synthetique;
+doc_0098.jpg;devis;BÈGUE BTP;4182336;2026-08-07;DV-2026-2592;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:150;augraphy:difficile;rotation:6.8"
+doc_0099.jpg;incertain_autre;MOUKOURI Distribution;;2026-02-09;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.1"
+doc_0100.pdf;facture;DELAUNAY BTP;1134544;2026-10-20;FA-2026-8222;facile;pdf;synthetique;
+doc_0101.jpg;relance_impaye;SAS BIYA Services;3574000;2026-06-25;FAC-2025-5438;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.9"
+doc_0102.jpg;facture;OWONA BTP GIE;2639002;2026-09-30;FAC-2025-0652;difficile;scan;synthetique;"dpi:110;augraphy:difficile;rotation:-3.1"
+doc_0103.jpg;demande_devis;EKOTTO Négoce;;2026-09-26;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.8"
+doc_0104.jpg;demande_devis;SA HOARAU Logistique;;2026-07-29;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.7"
+doc_0105.jpg;reclamation;WAMBA BTP;;2026-09-14;;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:110;augraphy:difficile;rotation:2.9"
+doc_0106.pdf;facture;SA GUILBERT Distribution;276541;2026-10-29;FA-2025-9851;facile;pdf;synthetique;
+doc_0107.jpg;changement_coordonnees;TANGUY BTP SA;;2026-04-18;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.8"
+doc_0108.jpg;facture;KAMGA BTP SARLU;477200;2026-11-27;FAC-2026-7578;difficile;scan;synthetique;"dpi:130;augraphy:difficile;rotation:1.8"
+doc_0109.pdf;bon_commande;SAS VASSEUR Négoce;2258834;2026-03-15;BC-2026-6351;facile;pdf;synthetique;
+doc_0110.pdf;devis;NKODO Technologies;9398808;2026-01-26;DEV-2026-6422;facile;pdf;synthetique;
+doc_0111.jpg;incertain_autre;DOS SANTOS Distribution;;2026-02-06;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.8"
+doc_0112.jpg;devis;MANGA Services;1267270;2026-03-18;DV-2025-3370;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.4"
+doc_0113.jpg;facture;NANA BTP SARL;100170;2026-02-06;INV-2026-2225;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.2"
+doc_0114.jpg;devis;Ets YOMBI Technologies;4375200;2026-11-19;DEV-2026-8766;difficile;scan;synthetique;"dpi:150;augraphy:difficile;rotation:3.2"
+doc_0115.pdf;facture;ESSOMBA Technologies;106252;2026-05-01;INV-2026-1383;facile;pdf;synthetique;
+doc_0116.jpg;facture;SARL YOMBI Equipements;896283;2026-05-17;INV-2026-3962;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.9"
+doc_0117.jpg;relance_impaye;ESSOMBA Industrie;3437500;2026-01-31;FAC-2025-8057;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.2"
+doc_0118.jpg;changement_coordonnees;ESSOMBA Services Ets;;2026-07-03;FAC-2025-5986;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.6"
+doc_0119.pdf;facture;KENFACK Services;247921;2026-03-18;FAC-2026-0313;facile;pdf;synthetique;
+doc_0120.jpg;facture;SAS HAMADOU Industrie;326626;2026-09-07;FAC-2025-9728;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.3"
+doc_0121.jpg;incertain_autre;HAMADOU Distribution;;2026-09-12;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.1"
+doc_0122.jpg;devis;KAMGA Services;2093195;2026-07-11;DEV-2026-4419;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.0"
+doc_0123.jpg;devis;NANA Distribution;1168800;2026-09-16;DV-2026-1606;difficile;scan;synthetique;"dpi:110;augraphy:difficile;rotation:-0.6"
+doc_0124.pdf;reclamation;NDJOCK BTP;;2026-09-21;;facile;pdf;synthetique;
+doc_0125.jpg;facture;WAMBA Industrie;1018395;2026-02-09;FA-2025-8132;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:130;augraphy:difficile;rotation:-6.1"
+doc_0126.jpg;reclamation;ROUSSEAU Industrie;;2026-10-02;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.7"
+doc_0127.jpg;reclamation;BELLO Technologies;;2026-09-03;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.9"
+doc_0128.jpg;facture;DJOMO Services;181260;2026-08-06;INV-2025-3405;difficile;scan;synthetique;"tampon:ANNULÉ;dpi:110;augraphy:difficile;rotation:4.7"
+doc_0129.pdf;demande_devis;KENFACK BTP;;2026-07-05;;facile;pdf;synthetique;
+doc_0130.jpg;relance_impaye;ESSOMBA Logistique SAS;3719500;2026-05-25;FAC-2025-1679;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.2"
+doc_0131.jpg;demande_devis;YOMBI Distribution;;2026-01-22;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.4"
+doc_0132.jpg;reclamation;NJOYA Distribution;;2026-09-01;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:1.0"
+doc_0133.pdf;devis;Ets BAZIN BTP;4397940;2026-07-25;DV-2025-5549;facile;pdf;synthetique;
+doc_0134.pdf;incertain_autre;Ets TCHOUA Technologies;;2026-10-07;;facile;pdf;synthetique;
+doc_0135.jpg;changement_coordonnees;TCHOUA Logistique;;2026-01-14;;difficile;scan;synthetique;"tampon:PAYÉ;dpi:110;augraphy:difficile;rotation:2.2"
+doc_0136.jpg;demande_devis;MOUKOURI Négoce GIE;;2026-02-17;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:0.5"
+doc_0137.pdf;demande_devis;NKODO Distribution;;2026-07-31;;facile;pdf;synthetique;
+doc_0138.jpg;facture;SAS ESSOMBA Industrie;327938;2026-09-26;FAC-2025-5135;difficile;scan;synthetique;"tampon:URGENT;dpi:130;augraphy:difficile;rotation:-1.8"
+doc_0139.jpg;facture;BIGOT Equipements;8433360;2026-01-05;FA-2025-4873;difficile;scan;synthetique;"dpi:130;augraphy:difficile;rotation:3.3"
+doc_0140.pdf;facture;DESCHAMPS Equipements;505858;2026-03-22;INV-2026-7398;facile;pdf;synthetique;
+doc_0141.jpg;reclamation;NGUEMA Industrie;;2026-09-11;;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.2"
+doc_0142.pdf;facture;SAS NDJOCK Technologies;333542;2026-03-09;FA-2026-5558;facile;pdf;synthetique;
+doc_0143.pdf;incertain_autre;ONANA Logistique;;2026-03-17;;facile;pdf;synthetique;
+doc_0144.jpg;facture;FOTSO Industrie;1320455;2026-10-19;FAC-2026-0910;difficile;scan;synthetique;"dpi:130;augraphy:difficile;rotation:2.6"
+doc_0145.jpg;facture;MANGA Services;1451392;2026-08-28;FA-2025-2094;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-1.5"
+doc_0146.pdf;demande_devis;MBARGA Distribution;;2026-12-03;;facile;pdf;synthetique;
+doc_0147.jpg;demande_devis;TCHAMENI Distribution;;2026-11-19;;difficile;scan;synthetique;"tampon:REÇU LE;dpi:130;augraphy:difficile;rotation:-0.1"
+doc_0148.pdf;demande_devis;SA LECOQ Equipements;;2026-02-14;;facile;pdf;synthetique;
+doc_0149.jpg;facture;GAY Equipements;2993175;2026-02-24;INV-2025-1935;difficile;scan;synthetique;"dpi:130;augraphy:difficile;rotation:-5.1"
+doc_0150.jpg;facture;BARBIER Technologies;453627;2026-01-06;FA-2026-2693;moyen;scan;synthetique;"dpi:150;augraphy:moyen;rotation:-0.7"
