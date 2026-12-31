@@ -1,5 +1,3 @@
-# dispatcher-app
-Dispatcher intelligent de dossiers entrants
 # Dispatcher intelligent de dossiers entrants
 
 > Projet fil rouge d'un parcours de montée en compétences en **IA appliquée** (8 semaines).
@@ -18,11 +16,12 @@ Dispatcher intelligent de dossiers entrants
 3. [Structure du dépôt](#structure-du-dépôt)
 4. [Installation](#installation)
 5. [Jeu de référence](#jeu-de-référence)
-6. [Évaluation](#évaluation)
-7. [Feuille de route](#feuille-de-route)
-8. [Résultats](#résultats)
-9. [Sécurité et confidentialité](#sécurité-et-confidentialité)
-10. [Ressources](#ressources)
+6. [Base de référence](#base-de-référence)
+7. [Évaluation](#évaluation)
+8. [Feuille de route](#feuille-de-route)
+9. [Résultats](#résultats)
+10. [Sécurité et confidentialité](#sécurité-et-confidentialité)
+11. [Ressources](#ressources)
 
 ---
 
@@ -75,8 +74,8 @@ dispatcher-intelligent/
 │   └── securite/              # semaine 8 : défenses et validation des sorties
 │
 ├── evaluation/
-│   ├── evaluate.py            # calcule toutes les métriques en une commande
-│   └── baseline.py            # base de référence par mots-clés (niveau à battre)
+│   ├── baseline.py            # base de référence par mots-clés (niveau à battre)
+│   └── evaluate.py            # calcule toutes les métriques en une commande
 │
 ├── resultats/                 # predictions_*.csv et rapports d'évaluation
 └── docs/                      # rapport de synthèse, schémas, support de démo
@@ -126,13 +125,25 @@ doc_0003.pdf;relance_impaye;MORVAN Distribution;784000;2026-06-20;FAC-2025-6268;
 > (TF-IDF + régression logistique), il est découpé en 70 % entraînement / 30 % test, et les scores sont
 > calculés sur les 30 % que le modèle n'a jamais vus.
 
+## Base de référence
+
+`evaluation/baseline.py` est le système le plus simple possible : il lit le texte des PDF et applique des règles par mots-clés et des expressions régulières. Il ne fait **aucun OCR** : les scans (`.jpg`) restent illisibles pour lui. Ses scores fixent le niveau que chaque approche suivante doit battre.
+
+```bash
+python evaluation/baseline.py
+# → écrit resultats/predictions_baseline.csv
+```
+
 ## Évaluation
 
 L'évaluation compare les réponses du système aux réponses attendues. **Elle ne demande aucun entraînement** : elle fonctionne de la même façon pour un OCR, un LLM interrogé par prompt, des règles simples ou un modèle entraîné.
 
 ```bash
-python evaluation/evaluate.py --labels data/dataset/labels.csv --predictions resultats/predictions_baseline.csv
+python evaluation/evaluate.py
+# → compare resultats/predictions_baseline.csv à data/dataset/labels.csv
 ```
+
+Les chemins sont calculés à partir de l'emplacement des scripts (`Path(__file__)`) : les commandes fonctionnent quel que soit le dossier depuis lequel on les lance.
 
 Le fichier de prédictions reprend les colonnes de `labels.csv` (`fichier`, `categorie`, `montant_ttc`, `date`, `numero`), avec en plus `confiance`, `tokens_entree`, `tokens_sortie` et `duree_s`.
 
@@ -151,7 +162,11 @@ Les résultats sont aussi présentés **par niveau de difficulté** et **par sou
 
 ## Feuille de route
 
-- [ ] **Semaine 0 · Socle commun** : jeu de référence, dépôt Git, script d'évaluation, base de référence
+- [ ] **Semaine 0 · Socle commun**
+  - [x] Jeu de référence : 150 documents annotés, étiquettes vérifiées
+  - [x] Base de référence par mots-clés (`baseline.py`)
+  - [ ] Script d'évaluation : classification ✅, extraction ✅, résultats par difficulté ✅, coût / latence et liste des erreurs à compléter
+  - [ ] Ajout de 20 à 30 documents réels anonymisés
 - [ ] **Semaines 1-2 · OCR et extraction** : Docling, comparaison Granite-Docling / OCR classique
 - [ ] **Semaines 3-4 · Classification** : prompt seul, few-shot, TF-IDF + régression logistique ; sortie JSON validée par Pydantic
 - [ ] **Semaine 5 · Routage** : RouteLLM, coût total avec et sans routage
@@ -162,13 +177,32 @@ Les résultats sont aussi présentés **par niveau de difficulté** et **par sou
 
 *Tableau mis à jour à la fin de chaque phase.*
 
-| Approche | F1 classification | Exactitude montant | Coût / doc | Latence | Escalade |
-|---|---|---|---|---|---|
-| Base de référence (mots-clés) | — | — | 0 FCFA | — | — |
-| LLM, prompt seul | — | — | — | — | — |
-| LLM, few-shot | — | — | — | — | — |
-| TF-IDF + régression logistique | — | — | 0 FCFA | — | — |
-| Avec routage | — | — | — | — | — |
+| Approche | Exactitude catégorie | F1 macro | Exactitude montant | Coût / doc | Latence | Escalade |
+|---|---|---|---|---|---|---|
+| Base de référence (mots-clés) | 46 % | 0,53 | 41 % | 0 FCFA | — | — |
+| LLM, prompt seul | — | — | — | — | — | — |
+| LLM, few-shot | — | — | — | — | — | — |
+| TF-IDF + régression logistique | — | — | — | 0 FCFA | — | — |
+| Avec routage | — | — | — | — | — | — |
+
+**Lecture de la base de référence.** Précision de 1,00 sur toutes les catégories sauf `incertain_autre`, mais rappel faible (0,27 à 0,67) : les règles ne se trompent pas sur du texte propre, mais les 90 scans, sans texte lisible, finissent tous dans `incertain_autre`. Le point faible à corriger en priorité est la lecture des scans (OCR, semaines 1-2), pas la classification.
+
+| Base de référence | Exactitude catégorie |
+|---|---|
+| PDF natifs (60) | 100 % |
+| Scans (90) | 10 % |
+| Difficulté facile / moyen / difficile | 100 % / 13 % / 5 % |
+
+| Champ extrait | Exactitude (documents où une valeur est attendue) |
+|---|---|
+| Montant TTC | 41 % |
+| Date | 40 % |
+| Numéro | 42 % |
+| Émetteur | 40 % |
+
+L'exactitude des champs est calculée **uniquement sur les documents où le corrigé contient une valeur** : sinon, une case vide « devinée » sur un scan illisible compterait comme une bonne réponse. Les ~40 % correspondent aux 60 PDF sur 150 : tout est trouvé sur les PDF, rien sur les scans.
+
+**Objectif des semaines 1-2 (Docling) :** rapprocher les scores des scans de ceux des PDF, et faire passer l'extraction du montant nettement au-dessus de 41 %.
 
 ## Sécurité et confidentialité
 
